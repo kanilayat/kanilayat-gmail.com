@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>High School</title><link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+	<style type="text/css">
+		nav.navbar {
+			background-color: deeppink;	
+		}
+		nav.navbar h1 {
+			font-size: 2rem;
+			margin: 0;
+			text-align: center;
+			color: #fff;
+		}
+		.newspaper-header {
+			text-align: center;
+			font-size: 2.5rem;
+			font-weight: bold;
+			color: black;
+			margin: 30px 0 10px;
+		}
+		.newspaper-subtitle {
+			text-align: center;
+			font-style: italic;
+			color: #555;
+			margin-bottom: 40px;
+		}
+		.featured-stories {
+			display: grid;
+			grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+			gop: 25px;
+			margin-bottom: 50px;
+		}
+		.featured-stories.card {
+			border: 2px solid deeppink;
+			border-radius: 18px;
+			overflow: hidden;
+			box-shadow: 4px 10px rgba(0,0,0,0.2);
+			transition: transform 0.3s;
+			background-color: #fff;
+		}
+		.featured-stories.card:hover{
+			transform: translateY(-5px);
+		}
+		.featured-stories.card img{
+			width: 100%;
+			height: auto;
+		}
+		h2, h3{
+			color: black;
+			text-align: center;
+			margin-top: 40px;
+			margin-bottom: 20px;
+		}
+		p{
+			text-align: center;
+			Line-height: 1.6;
+			font-size: 16px;
+			font-style: italic;
+		}
+		.high-image{
+			display: flex;
+			justify-content: center;
+			gap: 20px;
+			margin: 40px 0;
+			flex-wrap: wrap;
+		}
+		.high-image img{
+			width: 280px;
+			height: 75%;
+			object-fit: cover;
+			border-radius: 15px;
+			box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+			transition: 0.3s;
+		}
+		.high-image img:hover{
+			transform: scale(1.08);
+		}
+	@media (max-width: 768px){
+		.high{
+			padding: 20px;
+}
+		.high-image img{
+			width: 100%;
+			height: 3vh;
+		}
+		.high img{
+		height: 30vh;
+	}
+	</style>
+<body style="background-image: url(flower.JPG); font-family: Arial, sans-serif;background-repeat:no-repeat; background-size: cover;">
+	<nav class="navbar navbar-dark">
+		<div class="container">
+			<h1>My High School Journey</h1>
+		</div>
+	</nav>
+	<div class="newspaper-header">My High School</div>
+	<div class="newspaper-subtitle">My School, My Journey</div>
+	<div class="container featured-stories">
+		<div class="card">
+			<img src="high.jpg" alt="School logo">
+			<div class="card-body">
+				<h2 class="card-title">School Logo</h2>
+				<p class="card-text">This logo stands as a symbol of our commitment to quility education in Apayao, representing the light of wisdom that guides our students towards a successful future.</p>
+			</div>
+		</div>
+		<div class="card">
+			<img src="high school.jpeg" alt="School Building">
+			<div class="card-body">
+				<h2 class="card-title">My School Building</h2>
+				<p class="card-text">Step inside a vibrant school where every classroom is designed to spark curiosity and foster personal growth. This building is more than just a structure it is a safe sanctuary where stories of discovery and lifelong friendships begin. We take great pride in providing a nurturing space that inspires our students to dream big and achive their goals.</p>
+			</div>
+		</div>
+		<div class="card">
+			<img src="high3.webp" alt="Closing">
+			<div class="card-body">
+				<h2 class="card-title">Graduation</h2>
+				<p class="card-text">The graduation ceremony is a bittersweet celebration of our hard work and growth. It is a time to honor our achievements, expree gratitude to our teachers and parents, and bid a temperory farewell to friends. As we move up, we carry with us the lessons of the past and the excitement for the new chapters ahead.</p>
+			</div>
+		</div>
+	</div>
+	<div class="container mt-5">
+			<h2>Vision</h2>
+		<p>A learning institution committed to developing highly skilled, globally competitive, and holistic individuals through quality vocational education and technical training.</p>
+			<h2>Mission</h2>
+		<p>To provide specialized vocational training and a strong academic foundation, fostering "4Ps" (Proper, Practical, Productive, Professional) skills to produce self-reliant and productive citizens in the community.</p>
+			<h2>Our Core Values</h2> 
+		<p>Maka-Diyos</p>
+		<p>Maka-tao</p>
+		<p>Makakalikasan</p>
+		<p>Makabansa</p>
+			<h2>School Hymn</h2>
+		<p>Blest with nature’s beauty and bounty</p>
+		<p>Streams of graces by the Almighty</p>
+		<p>Cradled by your people</p>
+		<p>So noble and free</p>
+		<p>Pudtol, our home to you</p>
+		<p>We pledge our loyalty</p>
+
+		<p>Our labours, our yields we humbly offer</p>
+		<p>Our dreams and hopes we hold up high</p>
+		<p>One in our vision,</p>
+		<p>Your greatness forever</p>
+		<p>Is our battlecry</p>
+
+
+		<p>Pudtol, our beloved home</p>
+		<p>Our hearts exalt in your grandeur</p>
+
+		<p>A place to love and to treasure</p>
+		<p>For the great and the brave</p>
+		<p>Shine in your bosom</p>
+
+		<p>Diversed we are</p>
+		<p>Yet proud of our identity</p>
+		<p>Working for peace and prosperity</p>
+		<p>Wisdom we seek incessantly</p>
+		<p>As we care and serve selflessly</p>
+
+
+		<p>Pudtol, our beloved home</p>
+		<p>Our hearts exalt in your grandeur</p>
+		<p>A place to love and to treasure</p>
+		<p>For the great and the brave</p>
+		<p>Shine in your bo…som</p>
+		<h3>Achievements</h3>
+		<section class="high-image">
+			<img src="high1.webp">
+			<img src="high2.jpg">
+			<img src="high3.webp">
+			<img src="high4.webp">
+			<img src="high5.jpeg">	
+			<img src="high6.jpeg">
+			<img src="high7.jpeg">
+			<img src="high8.jpeg">
+			<img src="high9.jpeg">
+			<img src="high10.jpeg">	
+			<img src="high11.jpeg">
+		</section>
+	</div>
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>College</title>
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+	<style type="text/css">
+		nav.navbar {
+			background-color: deeppink;	
+		}
+		nav.navbar h1 {
+			font-size: 2rem;
+			margin: 0;
+			text-align: center;
+			color: #fff;
+		}
+		.newspaper-header {
+			text-align: center;
+			font-size: 2.5rem;
+			font-weight: bold;
+			color: black;
+			margin: 30px 0 10px;
+		}
+		.newspaper-subtitle {
+			text-align: center;
+			font-style: italic;
+			color: #555;
+			margin-bottom: 40px;
+		}
+		.featured-stories {
+			display: grid;
+			grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+			gop: 25px;
+			margin-bottom: 50px;
+		}
+		.featured-stories.card {
+			border: 2px solid deeppink;
+			border-radius: 18px;
+			overflow: hidden;
+			box-shadow: 4px 10px rgba(0,0,0,0.2);
+			transition: transform 0.3s;
+			background-color: #fff;
+		}
+		.featured-stories.card:hover{
+			transform: translateY(-5px);
+		}
+		.featured-stories.card img{
+			width: 100%;
+			height: auto;
+		}
+		h2, h3{
+			color: black;
+			text-align: center;
+			margin-top: 40px;
+			margin-bottom: 20px;
+		}
+		p{
+			text-align: center;
+			Line-height: 1.6;
+			font-size: 16px;
+			font-style: italic;
+		}
+	.college-image{
+		display: flex;
+		justify-content: center;
+		gap: 20px;
+		margin: 40px 0;
+		flex-wrap: wrap;
+	}
+	.college-image img{
+		width: 280px;
+		height: 200px;
+		object-fit: cover;
+		border-radius: 15px;
+		box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+		transition: 0.3s;
+	}
+	.college-image img:hover{
+		transform: scale(1.08);
+	}
+	@media (max-width: 768px){
+		.college{
+			padding: 20px;
+		}
+		h4{
+			font-size: 26px;
+		}
+		.college-image img{
+			width: 100%;
+			height: auto;
+		}
+	}
+	</style><body style="background-image: url(flower.JPG); font-family: Arial, sans-serif;background-repeat:no-repeat; background-size: cover;">
+	<nav class="navbar navbar-dark">
+		<div class="container">
+			<h1>My College Journey</h1>
+		</div>
+	</nav>
+	<div class="newspaper-header">My College</div>
+	<div class="newspaper-subtitle">My School, My Journey</div>
+	<div class="container featured-stories">
+		<div class="card">
+			<img src="college.jpg" alt="School logo">
+			<div class="card-body">
+				<h2 class="card-title">School Logo</h2>
+				<p class="card-text">This logo stands as a symbol of our commitment to quility education in Apayao, representing the light of wisdom that guides our students towards a successful future.</p>
+			</div>
+		</div>
+		<div class="card">
+			<img src="college1.jpg" alt="School Building">
+			<div class="card-body">
+				<h2 class="card-title">My School Building</h2>
+				<p class="card-text">Step inside a vibrant school where every classroom is designed to spark curiosity and foster personal growth. This building is more than just a structure it is a safe sanctuary where stories of discovery and lifelong friendships begin. We take great pride in providing a nurturing space that inspires our students to dream big and achive their goals.</p>
+			</div>
+		</div>
+	</div>
+	<div class="container mt-5">
+		<h2>Vision</h2>
+		<p>An innovation-driven higher education institution pursuing excellent in instruction, pioneering research, community empowerment, entrepreneurship, cultural preservation, and biodiversity protection and conservation.</p>
+		<h2>Mission</h2>
+		<p>Apayao State College is committed to nurturing and developing nation builders in critical fields towards producing graduates equipped with internationally competetive innovations who can transformm society for sustainable development.</p>
+			<h2>Our Core Values</h2> 
+		<p>Maka-Diyos</p>
+		<p>Maka-tao</p>
+		<p>Makakalikasan</p>
+		<p>Makabansa</p>
+		<h2>ASC Hymn</h2>
+		<p>Chorus:</p>
+		<p>On March here we are all ASC-ians</p>
+		<p>One heart, one soul, one mind</p>
+		<p>With joy we bravely all stride,</p>
+		<p>ASC is our pride.</p>
+		<p>The future smiles on us,</p>
+		<p>that’s why we study hard.</p>
+		<p>This is our school song for the truth,</p>
+		<p>the just, the right.</p>
+
+		<p>Today we all stand,</p>
+		<p>On ASC verdant land.</p>
+		<p>Its beautiful hills and valleys</p>
+		<p>Wonderful people, rivers, and trees.</p>
+
+		<p>Onward we all strive,</p>
+		<p>Thru faith and hope alive</p>
+		<p>Bring forth happy people,</p>
+		<p>Undivided peaceful tribe</p>
+		<p>Forward we all march,</p>
+		<p>Our visions great and bright</p>
+		<p>Nourished body and mind</p>
+		<p>Aspirations great divine.</p>
+
+		<p>Repeat Chorus:</p>
+		<p>This is our school song for the truth, the just, the right.</p>
+		<h3>Achievements</h3>
+	<section class="college-image">
+				<img src="college2.jpg">
+			</section>
+		</div>
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
